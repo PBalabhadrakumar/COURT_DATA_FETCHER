@@ -1,0 +1,1817 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <link href="favicon.ico" rel="icon" type="image/x-icon"/>
+  <meta content="" name="description"/>
+  <meta content="" name="author"/>
+  <title>
+   Home - eCourt India Services
+  </title>
+  <script src="/ecourtindia_v6/vendor/jquery/jquery.min.js">
+  </script>
+  <script src="/ecourtindia_v6/dist1/js/jquery.validate.min.js" type="text/javascript">
+  </script>
+  <!--<script src="/ecourtindia_v6/dist1/js/chosen.jquery.min.js"></script>	
+	<link href="/ecourtindia_v6/dist1/css/chosen.min.css" rel="stylesheet">	-->
+  <script src="/ecourtindia_v6/jquery-date/js/jquery-ui.js">
+  </script>
+  <link href="/ecourtindia_v6/jquery-date/jquery-ui.css" rel="stylesheet"/>
+  <script src="/ecourtindia_v6/js/components.js">
+  </script>
+  <!--<script src="/ecourtindia_v6/csrf-magic.js"></script>-->
+  <script src="/ecourtindia_v6/dist1/vendor/bootstrap5/js/bootstrap.bundle.js">
+  </script>
+  <link href="/ecourtindia_v6/dist1/vendor/bootstrap5/css/bootstrap.css" rel="stylesheet"/>
+  <link href="/ecourtindia_v6/vendor/fontawesome-free/css/all.min.css" rel="stylesheet"/>
+  <!-- Custom styles for this template -->
+  <link href="css/mystyle.css" rel="stylesheet"/>
+  <link href="css/jquery-scrollify-style.css" rel="stylesheet"/>
+  <script src="/ecourtindia_v6/js/myscript.js">
+  </script>
+  <script src="/ecourtindia_v6/js/jQuery.highlight.js">
+  </script>
+  <script src="/ecourtindia_v6/js/jquery.scrollify.js">
+  </script>
+  <script src="pramukhime/js/pramukhime.js" type="text/javascript">
+  </script>
+  <script src="pramukhime/js/pramukhindic.js" type="text/javascript">
+  </script>
+  <style>
+   .alert {
+	    padding: 0px;
+	    margin-bottom: 2px;
+	    border: 1px solid transparent;
+	    border-radius: 4px;
+	}
+ 	label.error {
+	    color: red;
+	    font-size: 12px;
+		font-weight: normal !important;
+    }
+  </style>
+  <script>
+   var labels_array;
+var buttons_array;
+var alerts_array;
+$(document).ready(function(){
+
+	////For Right click and f12 disable///////
+	/*document.addEventListener('contextmenu',event => event.preventDefault());
+	document.onkeydown = function (event) {  
+	event = (event || window.event);  
+		if (event.keyCode == 123) {  
+			return false;  
+		}  
+	}  */
+	//////End /////////////
+   $('.sidebar-nav').height($(window).height())-50;
+});
+  </script>
+ </head>
+ <body class="">
+  <input id="base_url" name="base_url" type="hidden" value="/ecourtindia_v6"/>
+  <input id="hidSelLang" name="hidSelLang" type="hidden" value="english"/>
+  <input id="lang_choice" name="lang_choice" type="hidden" value="english"/>
+  <!-- Topbar 
+        <nav class="navbar navbar-expand navbar-light bg-info text-white topbar static-top border-bottom" id='topbar'>
+		<a class="align-items-center justify-content-center mr-2 text-decoration-none" href="/ecourtindia_v6/?p=home&app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19">
+        <img src="images/ecourts-logo.png" id='appl_logo'  alt="eCourts LOGO" style="width: 40px" />
+      
+		<span class="subHeading mr-2 d-inline-block text-white">eCourts App Store</span></a>
+		<span style="text-align: right;color: #0171bd;font-size: 0.9rem;" class="d-none d-sm-inline-block">
+			
+				</span>
+          <button id="sidebarToggleTop" class="btn btn-link d-none rounded-circle mr-3 float-right">
+            <i class="fa fa-bars"></i>
+          </button>
+
+          
+
+        </nav>-->
+  <nav class="navbar navbar-expand-lg bg-light p-0 secondary-navbar">
+   <div class="container d-flex flex-wrap">
+    <ul class="nav me-auto">
+     <li class="nav-item">
+      <!--<button class='btn btn-secondary btn-sm toolbarbtn' aria-label="Back"><i class="fas fa-arrow-left me-1" aria-hidden='true'></i></button>-->
+      <a aria-label="Reload" class="btn btn-secondary btn-sm toolbarbtn" href="/ecourtindia_v6/?p=home/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" id="reload">
+       <i aria-hidden="true" class="fas fa-redo-alt">
+       </i>
+      </a>
+     </li>
+     <li class="nav-item">
+      <a class="nav-link link-dark noToken" href="#navbarsToggle01">
+       Skip to Navigation
+      </a>
+     </li>
+     <li class="nav-item">
+      <a class="nav-link link-dark noToken" href="#sidebarMenu">
+       Skip to Main Content
+      </a>
+     </li>
+     <li class="nav-item">
+      <a class="nav-link link-dark" href="/ecourtindia_v6/?p=site_map/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">
+       Site map
+      </a>
+     </li>
+    </ul>
+    <ul class="nav">
+     <li class="nav-item border-start">
+      <a aria-label="Decrese Font Size" class="nav-link link-dark" href="javascript:void(0)" id="decresefont" title="Decrese Font Size">
+       A-
+      </a>
+     </li>
+     <li class="nav-item">
+      <a aria-label="Normal Font Size" class="nav-link link-dark" href="#" id="normalfont" title="Normal Font Size">
+       A
+      </a>
+     </li>
+     <li class="nav-item">
+      <a aria-label="Increse Font Size" class="nav-link link-dark" href="#" id="incresefont" title="Increse Font Size">
+       A+
+      </a>
+     </li>
+     <li class="nav-item border-start ps-2">
+      <a aria-label="normal contrast theme" class="nav-link link-dark" href="#" id="Defaultcontrast" onclick="setBackgroud('Defaultcontrast');" title="Default contrast">
+       A
+      </a>
+     </li>
+     <li class="nav-item pe-2">
+      <a aria-label="high contrast theme" class="nav-link link-dark text-white" href="#" id="Highcontrast" onclick="setBackgroud('Highcontrast');" title="High contrast">
+       A
+      </a>
+     </li>
+     <li class="nav-item dropdown border-start border-end">
+      <a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="" id="navbarDropdown" role="button">
+       Language
+       <input id="hidSelLang" name="hidSelLang" type="hidden" value=""/>
+       <input id="lang_choice" name="lang_choice" type="hidden" value=""/>
+      </a>
+      <ul aria-labelledby="navbarDropdown" class="dropdown-menu langdropdown">
+       <span id="selLang">
+       </span>
+       <li>
+        <a class="dropdown-item" href="/ecourtindia_v6/?p=home/fillLangState&amp;lang=English&amp;code=english&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19">
+         English
+        </a>
+       </li>
+       <li>
+        <a class="dropdown-item" href="/ecourtindia_v6/?p=home/fillLangState&amp;lang=Óż╣Óż┐Óż©ÓźŹÓż”ÓźĆ&amp;code=hindi&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19">
+         Óż╣Óż┐Óż©ÓźŹÓż”ÓźĆ
+        </a>
+       </li>
+       <li>
+        <a class="dropdown-item" href="/ecourtindia_v6/?p=home/fillLangState&amp;lang=Óż«Óż░ÓżŠÓżĀÓźĆ&amp;code=marathi&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19">
+         Óż«Óż░ÓżŠÓżĀÓźĆ
+        </a>
+       </li>
+       <li>
+        <a class="dropdown-item" href="/ecourtindia_v6/?p=home/fillLangState&amp;lang=Ó¬ŚÓ½üÓ¬£Ó¬░Ó¬ŠÓ¬żÓ½Ć&amp;code=gujarati&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19">
+         Ó¬ŚÓ½üÓ¬£Ó¬░Ó¬ŠÓ¬żÓ½Ć
+        </a>
+       </li>
+       <li>
+        <a class="dropdown-item" href="/ecourtindia_v6/?p=home/fillLangState&amp;lang=Ó▓ĢÓ▓©Ó│ŹÓ▓©Ó▓Ī&amp;code=kannada&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19">
+         Ó▓ĢÓ▓©Ó│ŹÓ▓©Ó▓Ī
+        </a>
+       </li>
+       <li>
+        <a class="dropdown-item" href="/ecourtindia_v6/?p=home/fillLangState&amp;lang=Ó«żÓ««Ó«┐Ó«┤Ó»Ź&amp;code=tamil&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19">
+         Ó«żÓ««Ó«┐Ó«┤Ó»Ź
+        </a>
+       </li>
+       <!--<li><a class="dropdown-item" href="#" onclick="funselectLang('English','english')">English</a></li>-->
+      </ul>
+     </li>
+    </ul>
+   </div>
+  </nav>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary primary-navbar">
+   <div class="container-fluid">
+    <a class="navbar-brand" href="/ecourtindia_v6/?p=home&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19">
+     <img alt="eCourt India Services" class="logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPsAAAA8AQMAAACaUV7pAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAABdJREFUeNpjYBgFo2AUjIJRMApGwVACAAe8AAEyxhPfAAAAAElFTkSuQmCC" title="eCourt India Services"/>
+     <img alt="eCourts LOGO" class="img-fluid" id="appl_logo" src="images/ecourts-logo.png"/>
+    </a>
+    <button aria-controls="navbarsToggle01" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbarsToggle01" data-bs-toggle="collapse" type="button">
+     <span class="navbar-toggler-icon">
+     </span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarsToggle01">
+     <ul class="navbar-nav ms-auto mb-2 mb-md-0">
+      <li class="nav-item">
+       <a aria-current="page" class="nav-link active" href="/ecourtindia_v6/?p=home/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19">
+        Home
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link noToken" href="http://ecommitteesci.gov.in/" rel="noopener noreferrer" target="_blank" title="External website that opens a new window">
+        e-Committee
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link noToken" href="http://supremecourtofindia.nic.in/" rel="noopener noreferrer" target="_blank" title="External website that opens a new window">
+        Supreme Court
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="/ecourtindia_v6/?p=high_court/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19">
+        High Courts
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link noToken" href="https://ecourts.gov.in/ecourts_home/index.php" rel="noopener noreferrer" target="_blank" title="District Courts">
+        District Courts
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="http://njdg.ecourts.gov.in/njdg_public/" rel="noopener noreferrer" target="_blank" title="External website that opens a new window">
+        NJDG
+       </a>
+      </li>
+      <li class="nav-item">
+       <a class="nav-link" href="/ecourtindia_v6/?p=contact_us/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19">
+        Contact Us
+       </a>
+      </li>
+     </ul>
+    </div>
+   </div>
+  </nav>
+  <script src="/ecourtindia_v6/js/home.js" type="text/javascript">
+  </script>
+  <script src="/ecourtindia_v6/js/myscript.js" type="text/javascript">
+  </script>
+  <script src="/ecourtindia_v6/js/common_header.js" type="text/javascript">
+  </script>
+  <div class="container-fluid">
+   <div class="row" id="divLangState">
+    <nav class="col-md-3 col-lg-2 d-md-block bg-light sidebar overflow-auto" id="sidebarMenu">
+     <div class="position-sticky pt-3">
+      <span class="nav-link text-center fw-bold">
+       Search Menu
+      </span>
+      <ul class="nav flex-column sidebarMainMenu">
+       <li class="nav-item">
+        <a aria-current="page" class="nav-link text-md-center text-start shadow border rounded mb-1 mx-2 active" href="/ecourtindia_v6/?p=home/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" id="leftPaneMenuCnr">
+         <img alt="CNR Number menu" class="cnr-dp" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAU4AAACbAQMAAAA3GeACAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAAB1JREFUeNrtwQENAAAAwqD3T20PBxQAAAAAAACXBhoJAAFsyjjLAAAAAElFTkSuQmCC"/>
+         CNR Number
+        </a>
+       </li>
+       <li class="nav-item">
+        <a class="nav-link text-md-center text-start shadow border rounded mx-2 mb-1" href="/ecourtindia_v6/?p=casestatus/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" id="leftPaneMenuCS">
+         <img alt="Case Status menu" class="case-status-dp" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAU4AAACbAQMAAAA3GeACAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAAB1JREFUeNrtwQENAAAAwqD3T20PBxQAAAAAAACXBhoJAAFsyjjLAAAAAElFTkSuQmCC"/>
+         Case Status
+        </a>
+       </li>
+       <li class="nav-item">
+        <a class="nav-link text-md-center text-start shadow border rounded mx-2 mb-1" href="/ecourtindia_v6/?p=courtorder/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" id="leftPaneMenuCO">
+         <img alt="Court Orders menu" class="court-orders-dp" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAU4AAACbAQMAAAA3GeACAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAAB1JREFUeNrtwQENAAAAwqD3T20PBxQAAAAAAACXBhoJAAFsyjjLAAAAAElFTkSuQmCC"/>
+         Court Orders
+        </a>
+       </li>
+       <li class="nav-item">
+        <a class="nav-link text-md-center text-start shadow border rounded mx-2 mb-1" href="/ecourtindia_v6/?p=cause_list/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" id="leftPaneMenuCL">
+         <img alt="Cause list menu" class="causelist-dp" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAU4AAACbAQMAAAA3GeACAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAAB1JREFUeNrtwQENAAAAwqD3T20PBxQAAAAAAACXBhoJAAFsyjjLAAAAAElFTkSuQmCC"/>
+         Cause List
+        </a>
+       </li>
+       <li class="nav-item">
+        <a class="nav-link text-md-center text-start shadow border rounded mx-2 mb-1" href="/ecourtindia_v6/?p=caveat_search/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" id="leftPaneMenuCavet">
+         <img alt="Caveat Search menu" class="" src="images/cav-search.jpg"/>
+         Caveat Search
+        </a>
+       </li>
+       <li class="nav-item">
+        <a class="nav-link text-md-center text-start shadow border rounded mx-2 mb-1" href="/ecourtindia_v6/?p=location/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" id="leftPaneMenuLocation">
+         <img alt="Get Location menu" class="" src="images/court-complex-locator.jpg"/>
+         Location
+        </a>
+       </li>
+      </ul>
+     </div>
+    </nav>
+    <!--<script src="/ecourtindia_v6/js/common_header.js"></script>-->
+    <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4 maincontentDiv">
+     <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-0 mb-2">
+      <div class="col px-2">
+       <h2 class="h1class text-center" tabindex="0">
+        Case Status
+       </h2>
+       <!--<script src="/ecourtindia_v6/js/common_header.js" type="text/javascript"></script>-->
+       <input id="location_checked" name="location_checked" type="hidden" value="N"/>
+       <input id="s_type" name="s_type" type="hidden" value=""/>
+       <input id="sees_complex_code" name="sees_complex_code" type="hidden" value="0"/>
+       <input id="sees_district_code" name="sees_district_code" type="hidden" value="0"/>
+       <input id="sees_est_code" name="sees_est_code" type="hidden"/>
+       <input id="active_tab" name="active_tab" type="hidden" value="party"/>
+       <input id="sees_court_est_code" name="sees_court_est_code" type="hidden" value="0"/>
+       <input id="session_differ_mast_est" name="session_differ_mast_est" type="hidden" value="N"/>
+       <div class="row statedistdiv p-3">
+        <div class="col-md-3" id="langState">
+         <select class="form-select form-select-sm" id="sess_state_code" name="sess_state_code" onchange="fillDistrict(this.value);">
+          <option value="0">
+           Select state
+          </option>
+          <option value="28">
+           Andaman and Nicobar
+          </option>
+          <option value="2">
+           Andhra Pradesh
+          </option>
+          <option value="36">
+           Arunachal Pradesh
+          </option>
+          <option value="6">
+           Assam
+          </option>
+          <option value="8">
+           Bihar
+          </option>
+          <option value="27">
+           Chandigarh
+          </option>
+          <option value="18">
+           Chhattisgarh
+          </option>
+          <option value="26">
+           Delhi
+          </option>
+          <option value="30">
+           Goa
+          </option>
+          <option value="17">
+           Gujarat
+          </option>
+          <option value="14">
+           Haryana
+          </option>
+          <option value="5">
+           Himachal Pradesh
+          </option>
+          <option value="12">
+           Jammu and Kashmir
+          </option>
+          <option value="7">
+           Jharkhand
+          </option>
+          <option value="3">
+           Karnataka
+          </option>
+          <option value="4">
+           Kerala
+          </option>
+          <option value="33">
+           Ladakh
+          </option>
+          <option value="37">
+           Lakshadweep
+          </option>
+          <option value="23">
+           Madhya Pradesh
+          </option>
+          <option value="1">
+           Maharashtra
+          </option>
+          <option value="25">
+           Manipur
+          </option>
+          <option value="21">
+           Meghalaya
+          </option>
+          <option value="19">
+           Mizoram
+          </option>
+          <option value="34">
+           Nagaland
+          </option>
+          <option value="11">
+           Odisha
+          </option>
+          <option value="35">
+           Puducherry
+          </option>
+          <option value="22">
+           Punjab
+          </option>
+          <option value="9">
+           Rajasthan
+          </option>
+          <option value="24">
+           Sikkim
+          </option>
+          <option value="10">
+           Tamil Nadu
+          </option>
+          <option value="29">
+           Telangana
+          </option>
+          <option value="38">
+           The Dadra And Nagar Haveli And Daman And Diu
+          </option>
+          <option value="20">
+           Tripura
+          </option>
+          <option value="15">
+           Uttarakhand
+          </option>
+          <option value="13">
+           Uttar Pradesh
+          </option>
+          <option value="16">
+           West Bengal
+          </option>
+         </select>
+         <input id="hdn_lang" name="hdn_lang" type="hidden" value=""/>
+        </div>
+        <div class="col-md-3">
+         <select aria-describedby="Select_alert" class="form-select form-select-sm" id="sess_dist_code" name="sees_dist_code" onchange="fillCourtComplex(this.value);">
+          <option value="0">
+           Select district
+          </option>
+         </select>
+        </div>
+        <div class="col-md-3">
+         <select aria-describedby="Select_alert" class="SDC_Select form-select form-select-sm col" id="court_complex_code" onchange="funShowDefaultTab('complex'); set_data()">
+          <option value="0">
+           Select court complex
+          </option>
+         </select>
+         <!--fillCauseList()-->
+        </div>
+        <div class="col-md-3" id="est_codes" style="display:none;">
+         <select aria-describedby="Select_alert" class="SDC_Select form-select form-select-sm col" id="court_est_code" onchange="funShowDefaultTab('establishment');set_data()">
+          <option value="0">
+           Select establishment
+          </option>
+         </select>
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="row mt-3">
+      <div class="col">
+       <ul class="nav nav-tabs sevenmenu" id="" role="tablist">
+        <li class="nav-item" role="presentation">
+         <button aria-controls="partynametab" aria-selected="true" class="nav-link tabs active" data-bs-target="#partynametab" data-bs-toggle="tab" id="partyname-tabMenu" onclick="validateStateDistCourt(this.id);" role="tab" type="button">
+          <i aria-hidden="true" class="fa fa-users fa-2x">
+          </i>
+          Party Name
+         </button>
+        </li>
+        <li class="nav-item" role="presentation">
+         <button aria-controls="casenumbertab" aria-selected="false" class="nav-link tabs" data-bs-target="#casenumbertab" data-bs-toggle="tab" id="casenumber-tabMenu" onclick="validateStateDistCourt(this.id);" role="tab" type="button">
+          <i aria-hidden="true" class="fa fa-info fa-2x">
+          </i>
+          Case Number
+         </button>
+        </li>
+        <li class="nav-item" role="presentation">
+         <button aria-controls="filingnumbertab" aria-selected="false" class="nav-link tabs" data-bs-target="#filingnumbertab" data-bs-toggle="tab" id="filingnumber-tabMenu" onclick="validateStateDistCourt(this.id)" role="tab" type="button">
+          <i aria-hidden="true" class="fa fa-copy fa-2x">
+          </i>
+          Filing Number
+         </button>
+        </li>
+        <li class="nav-item" role="presentation">
+         <button aria-controls="advnametab" aria-selected="false" class="nav-link tabs" data-bs-target="#advnametab" data-bs-toggle="tab" id="advname-tabMenu" onclick="validateStateDistCourt(this.id);" role="tab" type="button">
+          <i aria-hidden="true" class="fa fa-user fa-2x">
+          </i>
+          Advocate
+         </button>
+        </li>
+        <li class="nav-item" role="presentation">
+         <button aria-controls="firnumbertab" aria-selected="false" class="nav-link tabs" data-bs-target="#firnumbertab" data-bs-toggle="tab" id="firnumber-tabMenu" onclick="validateStateDistCourt(this.id);" role="tab" type="button">
+          <i aria-hidden="true" class="fab fa-wpforms fa-2x">
+          </i>
+          FIR Number
+         </button>
+        </li>
+        <li class="nav-item" role="presentation">
+         <button aria-controls="acttab" aria-selected="false" class="nav-link tabs" data-bs-target="#acttab" data-bs-toggle="tab" id="act-tabMenu" onclick="validateStateDistCourt(this.id);" role="tab" type="button">
+          <i class="fas fa-gavel fa-2x">
+          </i>
+          Act
+         </button>
+        </li>
+        <li class="nav-item" role="presentation">
+         <button aria-controls="casetypetab" aria-selected="false" class="nav-link tabs" data-bs-target="#casetypetab" data-bs-toggle="tab" id="casetype-tabMenu" onclick="validateStateDistCourt(this.id);" role="tab" type="button">
+          <i class="fas fa-file-alt fa-2x">
+          </i>
+          Case Type
+         </button>
+        </li>
+       </ul>
+       <div class="tab-content" id="myTabContent">
+        <div aria-labelledby="partyname-tabMenu" class="tab-pane fade show active border" id="partynametab" role="tabpanel">
+         <div id="partyname_div">
+          <form action="" id="frmsearch_name" method="post" name="frmsearch_name">
+           <h2 class="h2class text-start border-bottom py-2 ps-2" tabindex="0">
+            Case Status : Search by Petitioner/Respondent
+           </h2>
+           <p class="visually-hidden">
+            How to 1. Enter the Party Name, in part (minimum 3 characters) or full - e.g. for searching the Party Name ōRamesh Narayan Yadavö either Ramesh, Narayan, Yadav, Ram, Nar etc. can be given as the search criteria. 2. Party Name maybe the name of the Petitioner, Plaintiff, Complainant, Respondent, Defendant, Appellant, Accused or Extra Party. 3.In the Year box, enter the Case Registration Year. 4.Click on either the Pending or Disposed option button, according to the status of the Case. If you donÆt know the exact status of the Case, then click on the Both option button. 5. Enter the Captcha (the 5 alphanumeric characters shown on the screen) in the text box provided. 6. Click on the Go button, to get the list of Cases satisfying the given Party Name condition. 7. On finding the Case with the required Party Name, in the list, click on the adjacent View button from the list, to see the Case History of the respective Case.
+           </p>
+           <div class="row p-3 align-items-center">
+            <div class="col-md-auto text-sm-start text-md-end">
+             <label class="col-form-label" for="petres_name">
+              <span class="redStar">
+               *
+              </span>
+              Petitioner/Respondent
+             </label>
+            </div>
+            <div class="col-md-auto">
+             <input class="form-control" id="petres_name" maxlength="99" name="petres_name" onblur="reg_lang('N');" onfocus="reg_lang('N');" onkeypress="return event.keyCode != 13 &amp;&amp; /^[a-zA-Z._- ]$/.test(event.key);" placeholder="Enter Petitioner/Respondent" size="20" type="text"/>
+            </div>
+            <div class="col-md-auto text-sm-start text-md-end">
+             <label class="col-form-label" for="rgyearP">
+              <span class="redStar">
+               *
+              </span>
+              Registration Year
+             </label>
+            </div>
+            <div class="col-md-auto">
+             <input autocomplete="off" class="form-control regyear" id="rgyearP" maxlength="4" name="rgyearP" onblur="reg_lang('N');" onfocus="reg_lang('N');" onkeypress="return event.keyCode != 13 &amp;&amp; /[0-9]/.test(event.key);" placeholder="Enter Year" required="" style="width: 242px;" title="" type="text"/>
+            </div>
+            <div class="col-md-auto">
+             <div class="form-check form-check-inline">
+              <input checked="checked" class="form-check-input" id="radP" name="case_status" type="radio" value="Pending"/>
+              <label class="form-check-label" for="radP">
+               Pending
+              </label>
+             </div>
+             <div class="form-check form-check-inline">
+              <input class="form-check-input" id="radD" name="case_status" type="radio" value="Disposed"/>
+              <label class="form-check-label" for="radD">
+               Disposed
+              </label>
+             </div>
+             <div class="form-check form-check-inline">
+              <input class="form-check-input" id="radB" name="case_status" type="radio" value="Both"/>
+              <label class="form-check-label" for="radB">
+               Both
+              </label>
+             </div>
+            </div>
+           </div>
+           <div class="row px-3">
+            <label class="capLabel col-md-2 col-form-label font-weight-bold text-lg-end" for="">
+             Captcha
+            </label>
+            <div class="col-md-auto row" id="div_captcha_party">
+            </div>
+            <label class="col-md-auto col-form-label text-lg-right font-weight-bold" for="fcaptcha_code">
+             Enter Captcha
+            </label>
+            <input autocomplete="off" class="col-md-2 form-control w-auto" id="fcaptcha_code" maxlength="6" name="fcaptcha_code" onblur="reg_lang('N');" onfocus="reg_lang('N');" placeholder="Enter Captcha" type="text"/>
+           </div>
+           <div class="row p-3">
+            <div class="col-2">
+            </div>
+            <div class="col-md-auto">
+             <button class="btn btn-primary" onclick="submit_party_name();" type="button" value="Go">
+              Go
+             </button>
+             <input class="btn btn-secondary" name="reset " type="reset" value="Reset"/>
+            </div>
+           </div>
+           <div class="p-2" id="res_party">
+           </div>
+           <div class="row p-3" id="party_help">
+            <div class="col">
+             <h1 class="bg-primary fw-bold text-white howtotext rounded p-1">
+              <i aria-hidden="true" class="fa fa-question-circle">
+              </i>
+              How to
+             </h1>
+             <ul class="list-group list-group-numbered">
+              <li class="list-group-item">
+               <a href="/ecourtindia_v6/?p=view_help_videos/show_help_videos&amp;caseSearchType=CSPartyNameHelp&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer" target="_blank">
+                Click here to view help video
+               </a>
+              </li>
+              <li class="list-group-item">
+               Enter at least 3 characters
+              </li>
+              <li class="list-group-item">
+               Party Name maybe the name of the Petitioner, Plaintiff, Complainant, Respondent, Defendant, Appellant, Accused or Extra Party.
+              </li>
+              <li class="list-group-item">
+               In the Year box, enter the Case Registration Year.
+              </li>
+              <li class="list-group-item">
+               Select Pending or Disposed option button according to the status of the case. Click on Both option if case status is not known
+              </li>
+              <li class="list-group-item">
+               Enter the Captcha (the 5 alphanumeric characters shown on the screen) in the text box provided.
+              </li>
+              <li class="list-group-item">
+               Click on Go button to view the case details for the given FIR Number
+              </li>
+              <li class="list-group-item">
+               Click on the Go button, to get the list of cases matching the given party name
+              </li>
+             </ul>
+            </div>
+           </div>
+          </form>
+         </div>
+         <p class="text-center m-0">
+          <button class="btn btn-primary px-2 my-2 mx-auto" id="main_back_party" onclick="main_back('CSpartyName')" style="display:none">
+           Back
+          </button>
+         </p>
+         <div id="CSpartyName">
+         </div>
+         <div id="caseBusinessDiv_csParty" style="display:none">
+         </div>
+         <div id="caseBusinessDiv" style="display:none">
+         </div>
+         <div class="col text-center" id="printDiv" style="display:none;">
+          <input class="button btn btn-primary mx-auto" id="printbtn" onclick="printContent('caseBusinessDiv_csParty');" type="button" value="Print"/>
+         </div>
+        </div>
+        <div aria-labelledby="casenumber-tabMenu" class="tab-pane fade border" id="casenumbertab" role="tabpanel">
+         <div id="casenumber_div">
+          <form action="" id="search_case" method="post" name="search_case">
+           <h2 class="h2class text-start border-bottom py-2 ps-2" tabindex="0">
+            Case Status : Search by Case Number
+           </h2>
+           <div class="row p-3 align-items-center">
+            <div class="col-md-2 text-sm-start text-md-end">
+             <label class="col-form-label" for="case_type">
+              <span class="redStar">
+              </span>
+              Case Type
+             </label>
+            </div>
+            <div class="col-md-3">
+             <select class="form-select" id="case_type" name="case_type" required="">
+              <option>
+               Select case type
+              </option>
+             </select>
+            </div>
+            <div class="col-md-auto text-sm-start text-md-end">
+             <label class="col-form-label" for="search_case_no">
+              <span class="redStar">
+               *
+              </span>
+              Case Number
+             </label>
+            </div>
+            <div class="col-md-auto">
+             <input autocomplete="off" class="form-control" id="search_case_no" maxlength="7" name="search_case_no" onkeypress="return /[0-9]/.test(event.key);" placeholder="Case Number" required="" type="text"/>
+            </div>
+            <div class="col-md-auto text-sm-start text-md-end">
+             <label class="col-form-label" for="rgyear">
+              <span class="redStar">
+               *
+              </span>
+              Year
+             </label>
+            </div>
+            <div class="col-md-auto">
+             <input autocomplete="off" class="form-control regyear" id="rgyear" maxlength="4" name="rgyear" onkeypress="return /[0-9]/.test(event.key);" placeholder="Year" required="" type="text"/>
+            </div>
+           </div>
+           <div class="row px-3">
+            <label class="capLabel col-md-2 col-form-label font-weight-bold text-lg-end" for="">
+             Captcha
+            </label>
+            <div class="col-md-auto row" id="div_captcha_caseno">
+            </div>
+            <label class="col-md-auto col-form-label text-lg-right font-weight-bold" for="case_captcha_code">
+             Enter Captcha
+            </label>
+            <input autocomplete="off" class="col-md-2 form-control w-auto" id="case_captcha_code" maxlength="6" name="case_captcha_code" placeholder="Enter Captcha" type="text"/>
+           </div>
+           <div class="row p-3">
+            <div class="col-2">
+            </div>
+            <div class="col-md-auto">
+             <button class="btn btn-primary" onclick="submitCaseNo();" type="button">
+              Go
+             </button>
+             <input class="btn btn-secondary" name="reset" type="reset" value="Reset"/>
+            </div>
+           </div>
+           <div class="p-2" id="case_no_res">
+           </div>
+           <!--<div class="col" id="showList"  style="display:none;"></div>-->
+           <div class="row p-3" id="help_case">
+            <div class="col">
+             <h1 class="bg-primary fw-bold text-white howtotext rounded p-1">
+              <i aria-hidden="true" class="fa fa-question-circle">
+              </i>
+              How to
+             </h1>
+             <ul class="list-group list-group-numbered">
+              <li class="list-group-item">
+               <a href="/ecourtindia_v6/?p=view_help_videos/show_help_videos&amp;caseSearchType=CSCaseNumberHelp&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer" target="_blank">
+                Click here to view help video
+               </a>
+              </li>
+              <li class="list-group-item">
+               Select case type
+              </li>
+              <li class="list-group-item">
+               Enter the case registration number
+              </li>
+              <li class="list-group-item">
+               In the Year box, enter the Case Registration Year.
+              </li>
+              <li class="list-group-item">
+               Enter the Captcha (the 5 alphanumeric characters shown on the screen) in the text box provided.
+              </li>
+              <li class="list-group-item">
+               Click on Go button to view the case details for the given Case Number
+              </li>
+              <li class="list-group-item">
+               Click on the View button to see the Case History of the respective Case
+              </li>
+             </ul>
+            </div>
+           </div>
+          </form>
+         </div>
+         <p class="text-center m-0">
+          <button class="btn btn-primary px-2 my-2 mx-auto" id="main_back_caseNo" onclick="main_back('CScaseNumber')" style="display:none">
+           Back
+          </button>
+         </p>
+         <div id="CScaseNumber">
+         </div>
+         <div id="caseBusinessDiv_csNo" style="display:none">
+         </div>
+         <div class="col text-center" id="printDiv_csNo" style="display:none;">
+          <input class="button btn btn-primary mx-auto" id="printbtn" onclick="printContent('caseBusinessDiv_csNo');" type="button" value="Print"/>
+         </div>
+        </div>
+        <div aria-labelledby="filingnumber-tabMenu" class="tab-pane fade border" id="filingnumbertab" role="tabpanel">
+         <div id="filingnumber_div">
+          <form action="" id="frm_file_search_name" method="post" name="frm_file_search_name">
+           <h2 class="h2class text-start border-bottom py-2 ps-2" tabindex="0">
+            Case Status : Search by Filing Number
+           </h2>
+           <p class="visually-hidden">
+            How to 1. In the Filing Number box, enter the Filing Number of the Case. 2. In the Year box, enter the Case Filing Year. 3. Enter the Captcha (the 5 alphanumeric characters shown on the screen) in the text box provided. 4. Click on Go button to view the case matching the given filing number 5. Click on the View button to see the Case History of the respective Case
+           </p>
+           <div class="row p-3 align-items-center">
+            <div class="col-md-auto text-sm-start text-md-end" id="case_type_lbl_div" style="display:none;">
+             <label class="col-form-label" for="case_type44">
+              <span class="redStar">
+               *
+              </span>
+              Case Type
+             </label>
+            </div>
+            <div class="col-md-3" id="case_type_div" style="display:none;">
+             <select aria-describedby="Select_alert" class="form-select" id="case_type_1" name="case_type">
+              <option value="">
+               Select case type
+              </option>
+             </select>
+            </div>
+            <div class="col-md-2 text-sm-start text-md-end">
+             <label class="col-form-label" for="filing_no">
+              <span class="redStar">
+               *
+              </span>
+              Filing Number
+             </label>
+            </div>
+            <div class="col-md-auto">
+             <input autocomplete="off" class="form-control" id="filing_no" maxlength="7" name="filing_no" onkeypress="return /[0-9]/.test(event.key);" placeholder="Filing Number" required="" type="text"/>
+            </div>
+            <div class="col-md-auto text-sm-start text-md-end">
+             <label class="col-form-label" for="rgyearP">
+              <span class="redStar">
+               *
+              </span>
+              Year
+             </label>
+            </div>
+            <div class="col-md-auto">
+             <input autocomplete="off" class="form-control regyear" id="filyear" maxlength="4" name="filyear" onkeypress="return /[0-9]/.test(event.key);" placeholder="Year" required="" type="text"/>
+            </div>
+           </div>
+           <div class="row px-3">
+            <label class="capLabel col-md-2 col-form-label font-weight-bold text-lg-end" for="">
+             Captcha
+            </label>
+            <div class="col-md-auto row" id="div_captcha_fileno">
+            </div>
+            <label class="col-md-auto col-form-label text-lg-right font-weight-bold" for="file_captcha_code">
+             Enter Captcha
+            </label>
+            <input autocomplete="off" class="col-md-2 form-control w-auto" id="file_captcha_code" maxlength="6" name="file_captcha_code" onfocus="reg_lang('N')" placeholder="Enter Captcha" type="text"/>
+           </div>
+           <div class="row p-3">
+            <div class="col-2">
+            </div>
+            <div class="col-md-auto">
+             <button class="btn btn-primary" onclick="submit_filing_no();" type="button">
+              Go
+             </button>
+             <!--<button type="reset" class="btn btn-secondary">Reset</button>-->
+             <input class="btn btn-secondary" name="reset" type="reset" value="Reset"/>
+            </div>
+           </div>
+           <div class="p-2" id="res_filing">
+           </div>
+           <div class="row p-3" id="help_filno">
+            <div class="col">
+             <h1 class="bg-primary fw-bold text-white howtotext rounded p-1">
+              <i aria-hidden="true" class="fa fa-question-circle">
+              </i>
+              How to
+             </h1>
+             <ul class="list-group list-group-numbered">
+              <li class="list-group-item">
+               <a href="/ecourtindia_v6/?p=view_help_videos/show_help_videos&amp;caseSearchType=CSFilingNumberHelp&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer" target="_blank">
+                Click here to view help video
+               </a>
+              </li>
+              <li class="list-group-item">
+               In the Filing Number box, enter the Filing Number of the Case.
+              </li>
+              <li class="list-group-item">
+               In the Year box, enter the Case Filing Year.
+              </li>
+              <li class="list-group-item">
+               Enter the Captcha (the 5 alphanumeric characters shown on the screen) in the text box provided.
+              </li>
+              <li class="list-group-item">
+               Click on Go button to view the case matching the given filing number
+              </li>
+              <li class="list-group-item">
+               Click on the View button to see the Case History of the respective Case
+              </li>
+             </ul>
+            </div>
+           </div>
+          </form>
+         </div>
+         <p class="text-center m-0">
+          <button class="btn btn-primary px-2 my-2 mx-auto" id="main_back_filingNo" onclick="main_back('CSfilingNumber')" style="display:none">
+           Back
+          </button>
+         </p>
+         <div id="CSfilingNumber">
+         </div>
+         <div id="caseBusinessDiv_filingNo" style="display:none">
+         </div>
+         <div class="col text-center" id="printDiv_filingno" style="display:none;">
+          <input class="button btn btn-primary mx-auto" id="printbtn" onclick="printContent('caseBusinessDiv_filingNo');" type="button" value="Print"/>
+         </div>
+        </div>
+        <div aria-labelledby="advnametab-tabMenu" class="tab-pane fade border" id="advnametab" role="tabpanel">
+         <div id="advname_div">
+          <form action="" id="frm_adv_search_name" method="post" name="frm_adv_search_name">
+           <h2 class="h2class text-start border-bottom py-2 ps-2" tabindex="0">
+            Case Status : Search by Advocate
+           </h2>
+           <p class="visually-hidden">
+            How to 1. The Cases can be searched by either clicking on the Advocate Name, Bar Registration Number or Advocate's Cause List (to view the date wise cause list of Advocate) option buttons. 2. On clicking the Advocate Name option button, enter the Name of the Advocate in the box, in part (minimum 3 characters) or full - e.g. for searching the name of the advocate as ōSuresh Mahohar Singhö either Suresh, Manohar, Singh, Sur, Sin etc., can be given. 3. On clicking the Bar Registration Number option button, enter the Bar Registration Number of the advocate, in the box, for e.g. MAH/XXXX/1982 (where MAH is the state code, XXXX is the bar registration number and 1982 is the year). 4. Click on either the Pending or Disposed option button, according to the status of the Case (only in case the Advocate Name or Bar Registration Number options have been chosen - refer to step iii and iv above). If you don't know the exact status of the Case, then click on the Both option button. 5. On clicking the Advocate's Cause List option button, enter the Bar Registration Number in the box, for e.g. MAH/XXXX/1982 (where MAH is the State Code, XXXX is the Bar Registration Number and 1982 is the Year) and select the Cause List Date from the calendar control. 6. Enter the Captcha (the 5 alphanumeric characters shown on the screen) in the text box provided. 7. In case of Advocate and Bar Registration Number option, Click on the Go button, to get Cases satisfying the given Advocate's Name or Bar Registration Number condition. Click on the adjacent View button from the list, to see the Case History of the respective Case. 8. In case of Advocate's Cause List option, Click on Go button, to get the Advocate's Cause List on the selected date.
+           </p>
+           <div class="row p-3 align-items-center">
+            <div class="col-md-auto">
+             <div class="form-check form-check-inline">
+              <input checked="checked" class="form-check-input" id="radAdvtName" name="radAdvt" onclick="show_bar_code()" type="radio" value="1"/>
+              <label class="form-check-label" for="radAdvtName">
+               Advocate
+              </label>
+             </div>
+             <div class="form-check form-check-inline">
+              <input class="form-check-input" id="radAdvtBarCode" name="radAdvt" onclick="show_bar_code()" type="radio" value="2"/>
+              <label class="form-check-label" for="radAdvtBarCode">
+               Bar Code
+              </label>
+             </div>
+             <div class="form-check form-check-inline">
+              <input class="form-check-input" id="radTodCaseList" name="radAdvt" onclick="show_bar_code()" type="radio" value="3"/>
+              <label class="form-check-label" for="radTodCaseList">
+               Date Case List
+              </label>
+             </div>
+            </div>
+            <div class="col-md-auto text-sm-start text-md-end adv_div">
+             <label class="col-form-label" for="rgyearP">
+              <span class="redStar">
+               *
+              </span>
+              Advocate
+             </label>
+            </div>
+            <div class="col-md-2 adv_div">
+             <input autocomplete="off" class="form-control" id="advocate_name" maxlength="100" name="advocate_name" onblur="reg_lang('N');" onfocus="reg_lang('N');" onkeypress="return event.keyCode != 13 &amp;&amp; /^[a-zA-Z. _-]$/.test(event.key);" placeholder="Advocate" size="30" tabindex="0" title="" type="text"/>
+             <div id="error_advocate_name">
+             </div>
+            </div>
+            <div class="col-md-auto text-sm-start text-md-end divAdvtBarCode" style="display:none">
+             <label class="col-form-label" for="adv_bar_state">
+              <span class="redStar">
+               *
+              </span>
+              Advocate Bar Code
+             </label>
+            </div>
+            <div class="col-md-2 input-group divAdvtBarCode w-250" style="display:none">
+             <input autocomplete="off" class="form-control csBarCode" id="adv_bar_state" maxlength="6" name="adv_bar_state" onblur="reg_lang('N');" onfocus="reg_lang('N');" onkeypress="return event.keyCode != 13 &amp;&amp; /[a-zA-Z]/.test(event.key);" placeholder="statecode" size="10" title="Enter Advocate state code Mandatory field" type="text"/>
+             <input autocomplete="off" class="form-control csBarCode" id="adv_bar_code" maxlength="8" name="adv_bar_code" onblur="reg_lang('N');" onfocus="reg_lang('N');" onkeypress="return event.keyCode != 13 &amp;&amp; /[0-9]/.test(event.key);" placeholder="barcode" size="10" title="Enter Advocate bar code Mandatory field" type="text"/>
+             <input autocomplete="off" class="form-control csBarCode" id="adv_bar_year" maxlength="4" name="adv_bar_year" onblur="reg_lang('N');" onfocus="reg_lang('N');" onkeypress="return event.keyCode != 13 &amp;&amp; /[0-9]/.test(event.key);" placeholder="year" size="4" title="Enter Advocate bar code year Mandatory field" type="text"/>
+             <div id="error_advocate_barcode">
+             </div>
+            </div>
+            <div class="col-md-auto" id="c_status">
+             <div class="form-check form-check-inline">
+              <input checked="checked" class="form-check-input" id="radPAdvt" name="case_status" type="radio" value="Pending"/>
+              <label class="form-check-label" for="radPAdvt">
+               Pending
+              </label>
+             </div>
+             <div class="form-check form-check-inline">
+              <input class="form-check-input" id="radDAdvt" name="case_status" type="radio" value="Disposed"/>
+              <label class="form-check-label" for="radDAdvt">
+               Disposed
+              </label>
+             </div>
+             <div class="form-check form-check-inline">
+              <input class="form-check-input" id="radBAdvt" name="case_status" type="radio" value="Both"/>
+              <label class="form-check-label" for="radBAdvt">
+               Both
+              </label>
+             </div>
+            </div>
+            <div class="col-md-auto divCaseListCal" style="display:none">
+             <label class="mainLabel col-form-label" for="caselist_date" tabindex="0">
+              <span class="redStar">
+               *
+              </span>
+              Case List Date
+             </label>
+            </div>
+            <div class="col-md-2 divCaseListCal" style="display:none">
+             <input autocomplete="off" class="form-control is-datepick" id="caselist_date" maxlength="10" name="caselist_date" size="11" tabindex="0" title="Enter Date in dd-mm-yyyy format Compulsory Field" type="text" value="08-08-2025 "/>
+             <!--<img class="calendar datepick-trigger" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAPAQMAAADXvd1sAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAAAxJREFUeNpjYCABAAAALQAB+yoTKgAAAABJRU5ErkJggg==" alt="Calendar Button" tabindex="0">-->
+            </div>
+            <div style="display:none;">
+             <img alt="Calendar Button" class="calendar" id="calImgAdv" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAPAQMAAADXvd1sAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAAAxJREFUeNpjYCABAAAALQAB+yoTKgAAAABJRU5ErkJggg==" tabindex="0"/>
+            </div>
+            <!--</div>-->
+           </div>
+           <div class="row px-3">
+            <label class="capLabel col-md-2 col-form-label font-weight-bold text-lg-end" for="">
+             Captcha
+            </label>
+            <div class="col-md-auto row" id="div_captcha_adv">
+            </div>
+            <label class="col-md-auto col-form-label text-lg-right font-weight-bold" for="fcaptcha_code">
+             Enter Captcha
+            </label>
+            <input autocomplete="off" class="col-md-2 form-control w-auto" id="adv_captcha_code" maxlength="6" name="adv_captcha_code" onblur="reg_lang('N');" onfocus="reg_lang('N');" placeholder="Enter Captcha" type="text"/>
+           </div>
+           <div class="row p-3">
+            <div class="col-2">
+            </div>
+            <div class="col-md-auto">
+             <button class="btn btn-primary" onclick="submit_adv_name()" type="button">
+              Go
+             </button>
+             <!--<button type="reset" class="btn btn-secondary"></button>-->
+             <input class="btn btn-secondary" name="reset" type="reset" value="Reset"/>
+            </div>
+           </div>
+           <div class="p-2" id="res_adv_name">
+           </div>
+           <div class="row p-3" id="help_adv">
+            <div class="col">
+             <h1 class="bg-primary fw-bold text-white howtotext rounded p-1">
+              <i aria-hidden="true" class="fa fa-question-circle">
+              </i>
+              How to
+             </h1>
+             <ul class="list-group list-group-numbered">
+              <li class="list-group-item">
+               <a href="/ecourtindia_v6/?p=view_help_videos/show_help_videos&amp;caseSearchType=CSAdvocateHelp&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer" target="_blank">
+                Click here to view help video
+               </a>
+              </li>
+              <li class="list-group-item">
+               The Cases can be searched by either clicking on the Advocate Name, Bar Registration Number or Advocate's Cause List (to view the date wise cause list of Advocate) option buttons.
+              </li>
+              <li class="list-group-item">
+               On clicking the Advocate Name option button, enter the Name of the Advocate in the box, in part (minimum 3 characters) or full - e.g. for searching the name of the advocate as ‚Suresh Mahohar Singh‚ either Suresh, Manohar, Singh, Sur, Sin etc.
+              </li>
+              <li class="list-group-item">
+               On clicking the Bar Registration Number option button, enter the Bar Registration Number of the advocate in the box, for e.g. MAH/XXXX/1982 (where MAH is the state code, XXXX is the bar registration number and 1982 is the year).
+              </li>
+              <li class="list-group-item">
+               Click on either the Pending or Disposed option button, according to the status of the Case (only in case the Advocate Name or Bar Registration Number options have been chosen
+              </li>
+              <li class="list-group-item">
+               On clicking the Advocate's Cause List option button, enter the Bar Registration Number in the box, for e.g. MAH/XXXX/1982 (where MAH is the State Code, XXXX is the Bar Registration Number and 1982 is the Year) and select the Cause List Date from the calendar control.
+              </li>
+              <li class="list-group-item">
+               Enter the Captcha (the 5 alphanumeric characters shown on the screen) in the text box provided.
+              </li>
+              <li class="list-group-item">
+               For Advocate and Bar Registration Number options, click on the Go button to display cases matching the Advocateâ‚¬â„¢s Name or Bar Registration Number. Click on the View button from the list, to see the Case History of the respective Case.
+              </li>
+              <li class="list-group-item">
+               For Advocateâ‚¬â„¢s Cause List option, click on Go button to get the Advocateâ‚¬â„¢s Cause List on the selected date
+              </li>
+             </ul>
+            </div>
+           </div>
+          </form>
+         </div>
+         <p class="text-center m-0">
+          <button class="btn btn-primary px-2 my-2 mx-auto" id="main_back_AdvName" onclick="main_back('CSAdvName')" style="display:none">
+           Back
+          </button>
+         </p>
+         <div id="CSAdvName">
+         </div>
+         <div id="caseBusinessDiv_AdvName" style="display:none">
+         </div>
+         <div class="col text-center" id="printDiv_advnm" style="display:none;">
+          <input class="button btn btn-primary mx-auto" id="printbtn" onclick="printContent('caseBusinessDiv_AdvName');" type="button" value="Print"/>
+         </div>
+        </div>
+        <div aria-labelledby="firnumber-tabMenu" class="tab-pane fade border" id="firnumbertab" role="tabpanel">
+         <div id="firnumber_div">
+          <form action="" id="search_fir" method="post" name="search_fir">
+           <h2 class="h2class text-start border-bottom py-2 ps-2" tabindex="0">
+            Case Status : Search by FIR number
+           </h2>
+           <p class="visually-hidden">
+            How to 1. Select the Police Station from the select box. 2. In the FIR Number box, enter the FIR Number of the case. 3. In the Year box, enter the FIR Year. 4. Click on either the Pending or Disposed option button, according to the status of the Case. If you don't know the exact status of the Case, then click on the Both option button. 5. Enter the Captcha (the 5 alphanumeric characters shown on the screen) in the text box provided. 6. Click on the Go button, to get the Case satisfying the FIR Number search criteria. 7. Click on the adjacent View button, to see the Case History of the respective Case.
+           </p>
+           <div class="row p-3 align-items-center">
+            <div class="col-md-auto text-sm-start text-md-end">
+             <label class="col-form-label" for="police_st_code">
+              <span class="redStar">
+               *
+              </span>
+              Police Station
+             </label>
+            </div>
+            <div class="col-md-3">
+             <select aria-describedby="Select_alert" class="form-select" id="police_st_code" name="police_st_code" required="">
+              <option value="">
+               Select police station
+              </option>
+             </select>
+            </div>
+            <div class="col-md-auto text-sm-start text-md-end">
+             <label class="col-form-label" for="fir_no">
+              FIR Number
+             </label>
+            </div>
+            <div class="col-md-auto">
+             <input autocomplete="off" class="form-control" id="fir_no" maxlength="15" name="fir_no" onkeypress="return /[0-9]/.test(event.key);" placeholder="FIR Number" size="10" type="text"/>
+            </div>
+            <div class="col-md-auto text-sm-start text-md-end">
+             <label class="col-form-label" for="firyear">
+              Year
+             </label>
+            </div>
+            <div class="col-md-auto">
+             <input autocomplete="off" class="form-control regyear" id="firyear" maxlength="4" name="firyear" onkeypress="return /[0-9]/.test(event.key);" placeholder="Year" type="text"/>
+            </div>
+            <div class="col-md-auto">
+             <div class="form-check form-check-inline">
+              <input checked="checked" class="form-check-input" id="radPFir" name="case_status" type="radio" value="Pending"/>
+              <label class="form-check-label" for="radPFir">
+               Pending
+              </label>
+             </div>
+             <div class="form-check form-check-inline">
+              <input class="form-check-input" id="radDFir" name="case_status" type="radio" value="Disposed"/>
+              <label class="form-check-label" for="radDFir">
+               Disposed
+              </label>
+             </div>
+             <div class="form-check form-check-inline">
+              <input class="form-check-input" id="radBFir" name="case_status" type="radio" value="Both"/>
+              <label class="form-check-label" for="radBFir">
+               Both
+              </label>
+             </div>
+            </div>
+           </div>
+           <div class="row px-3">
+            <label class="capLabel col-md-2 col-form-label font-weight-bold text-lg-end" for="">
+             Captcha
+            </label>
+            <div class="col-md-auto row" id="div_captcha_fir">
+            </div>
+            <label class="col-md-auto col-form-label text-lg-right font-weight-bold" for="fir_captcha_code">
+             Enter Captcha
+            </label>
+            <input autocomplete="off" class="col-md-2 form-control w-auto" id="fir_captcha_code" maxlength="6" name="fir_captcha_code" onblur="reg_lang('N');" onfocus="reg_lang('N');" placeholder="Enter Captcha" type="text"/>
+           </div>
+           <div class="row p-3">
+            <div class="col-2">
+            </div>
+            <div class="col-md-auto">
+             <button class="btn btn-primary" onclick="submitFirNumber();" type="button">
+              Go
+             </button>
+             <input class="btn btn-secondary" name="reset" type="reset" value="Reset"/>
+            </div>
+           </div>
+           <div class="p-2" id="res_fir">
+           </div>
+           <div class="row p-3" id="help_fir">
+            <div class="col">
+             <h1 class="bg-primary fw-bold text-white howtotext rounded p-1">
+              <i aria-hidden="true" class="fa fa-question-circle">
+              </i>
+              How to
+             </h1>
+             <ul class="list-group list-group-numbered">
+              <li class="list-group-item">
+               <a href="/ecourtindia_v6/?p=view_help_videos/show_help_videos&amp;caseSearchType=CSFIRNumberHelp&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer" target="_blank">
+                Click here to view help video
+               </a>
+              </li>
+              <li class="list-group-item">
+               Select the Police Station from the select box.
+              </li>
+              <li class="list-group-item">
+               In the FIR Number box, enter the FIR Number of the case.
+              </li>
+              <li class="list-group-item">
+               In the Year box, enter the FIR Year.
+              </li>
+              <li class="list-group-item">
+               Select Pending or Disposed option button according to the status of the case. Click on Both option if case status is not known
+              </li>
+              <li class="list-group-item">
+               Enter the Captcha (the 5 alphanumeric characters shown on the screen) in the text box provided.
+              </li>
+              <li class="list-group-item">
+               Click on Go button to view the case details for the given FIR Number
+              </li>
+              <li class="list-group-item">
+               Click on the View button to see the Case History of the respective Case
+              </li>
+             </ul>
+            </div>
+           </div>
+          </form>
+         </div>
+         <p class="text-center m-0">
+          <button class="btn btn-primary px-2 my-2 mx-auto" id="main_back_Fir" onclick="main_back('CSFIRNumber')" style="display:none">
+           Back
+          </button>
+         </p>
+         <div id="CSFIRNumber">
+         </div>
+         <div id="caseBusinessDiv_Fir" style="display:none">
+         </div>
+         <div class="col text-center" id="printDiv_fir" style="display:none;">
+          <input class="button btn btn-primary mx-auto" id="printbtn" onclick="printContent('caseBusinessDiv_Fir');" type="button" value="Print"/>
+         </div>
+        </div>
+        <div aria-labelledby="act-tabMenu" class="tab-pane fade border" id="acttab" role="tabpanel">
+         <div id="act_div">
+          <form action="" id="frm_act" method="post" name="frm_act">
+           <h2 class="h2class text-start border-bottom py-2 ps-2" tabindex="0">
+            Case Status : Search by Act Type
+           </h2>
+           <p class="visually-hidden">
+            How to 1. Facility to search the Acts from the Act list is also provided, since the Act List is very long. Enter a few letters of the Act Description in the Search Act box and press the Search button. 2. All the Acts matching the search criteria are displayed in the Act Type select box. Select the required Act Type from the select box. 3. If no search criteria are specified then, all the Acts are displayed in the Act Type select box. Select the required Act Type from the select box. 4. In the Under Section box, enter the Section which you want to search under the selected Act. If the section is not entered in the Under Section box, then the Cases belonging to all the sections under the selected Act will be listed. 5. Click on either the Pending or Disposed option button, according to the status of the Case. 6. Enter the Captcha (the 5 digit numbers shown on the screen) in the text box provided. 7. Click on the Go button, to get the Cases satisfying the given Act and Under Section condition. 8. Click on the adjacent View button from the list, to see the Case History of the respective Case.
+           </p>
+           <div class="row p-3 align-items-center">
+            <div class="col-md-auto text-sm-start text-md-end">
+             <label class="col-form-label" for="search_act">
+              Search Act
+             </label>
+            </div>
+            <div class="col-md-2">
+             <div class="input-group">
+              <input aria-describedby="fillActTypebtn" aria-label="Search Act" autocomplete="off" class="form-control" id="search_act" maxlength="100" name="search_act" onkeypress="return /[0-9a()-zA-Z]/i.test(event.key)" placeholder="Search Act" type="text"/>
+              <button class="btn btn-primary" id="fillActTypebtn" onclick="fillActType();" type="button">
+               <i aria-hidden="true" class="fa fa-search">
+               </i>
+              </button>
+             </div>
+            </div>
+            <div class="col-md-auto text-sm-start text-md-end">
+             <label class="col-form-label" for="actcode">
+              <span class="redStar">
+               *
+              </span>
+              Act Type
+             </label>
+            </div>
+            <div class="col-md-2">
+             <select aria-describedby="Select_alert" class="form-select" id="actcode" name="actcode" required="">
+              <option value="">
+               Select Act Type
+              </option>
+             </select>
+            </div>
+            <div class="col-md-auto text-sm-start text-md-end">
+             <label class="col-form-label" for="under_sec">
+              Under Section
+             </label>
+            </div>
+            <div class="col-md-auto">
+             <input autocomplete="off" class="form-control" id="under_sec" maxlength="15" name="under_sec" onkeypress="return /[0-9a-zA-Z]/i.test(event.key)" placeholder="Under Section" type="text"/>
+            </div>
+            <div class="col-md-auto">
+             <div class="form-check form-check-inline">
+              <input checked="checked" class="form-check-input" id="radPAct" name="case_status" type="radio" value="Pending"/>
+              <label class="form-check-label" for="radPAct">
+               Pending
+              </label>
+             </div>
+             <div class="form-check form-check-inline">
+              <input class="form-check-input" id="radDAct" name="case_status" type="radio" value="Disposed"/>
+              <label class="form-check-label" for="radDAct">
+               Disposed
+              </label>
+             </div>
+            </div>
+           </div>
+           <div class="row px-3">
+            <label class="capLabel col-md-2 col-form-label font-weight-bold text-lg-end" for="">
+             Captcha
+            </label>
+            <div class="col-md-auto row" id="div_captcha_act">
+            </div>
+            <label class="col-md-auto col-form-label text-lg-right font-weight-bold" for="act_captcha_code">
+             Enter Captcha
+            </label>
+            <input autocomplete="off" class="col-md-2 form-control w-auto" id="act_captcha_code" maxlength="6" name="act_captcha_code" placeholder="Enter Captcha" type="text"/>
+           </div>
+           <div class="row p-3">
+            <div class="col-2">
+            </div>
+            <div class="col-md-auto">
+             <button class="btn btn-primary" onclick="submitAct()" type="button">
+              Go
+             </button>
+             <input class="btn btn-secondary" name="reset" type="reset" value="Reset"/>
+            </div>
+           </div>
+           <div class="p-2" id="res_act">
+           </div>
+           <div class="row p-3" id="help_act">
+            <div class="col">
+             <h1 class="bg-primary fw-bold text-white howtotext rounded p-1">
+              <i aria-hidden="true" class="fa fa-question-circle">
+              </i>
+              How to
+             </h1>
+             <ul class="list-group list-group-numbered">
+              <li class="list-group-item">
+               <a href="/ecourtindia_v6/?p=view_help_videos/show_help_videos&amp;caseSearchType=CSActHelp&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer" target="_blank">
+                Click here to view help video
+               </a>
+              </li>
+              <li class="list-group-item">
+               To search Act from Act list, please enter minimum 3 characters of the Act description and click on search button
+              </li>
+              <li class="list-group-item">
+               All the Acts matching the search criteria are displayed in the Act Type select box. Select the required Act Type from the select box.
+              </li>
+              <li class="list-group-item">
+               If no search criteria are specified then, all the Acts are displayed, select the required Act Type from the select box.
+              </li>
+              <li class="list-group-item">
+               In the Under Section box, enter the Section which you want to search under the selected Act. If the section is not entered in the Under Section box, then the Cases belonging to all the sections under the selected Act will be listed.
+              </li>
+              <li class="list-group-item">
+               Click on either the Pending or Disposed option button, according to the status of the Case.
+              </li>
+              <li class="list-group-item">
+               Enter the Captcha (the 5 alphanumeric characters shown on the screen) in the text box provided.
+              </li>
+              <li class="list-group-item">
+               Click on the Go button, to get the Cases satisfying the given Act and Under Section condition.
+              </li>
+              <li class="list-group-item">
+               Click on the adjacent View button from the list, to see the Case History of the respective Case.
+              </li>
+             </ul>
+            </div>
+           </div>
+          </form>
+         </div>
+         <p class="text-center m-0">
+          <button class="btn btn-primary px-2 my-2 mx-auto" id="main_back_act" onclick="main_back('CSact')" style="display:none">
+           Back
+          </button>
+         </p>
+         <div id="CSact">
+         </div>
+         <div id="caseBusinessDiv_act" style="display:none">
+         </div>
+         <div class="col text-center" id="printDiv_act" style="display:none;">
+          <input class="button btn btn-primary mx-auto" id="printbtn" onclick="printContent('caseBusinessDiv_csParty');" type="button" value="Print"/>
+         </div>
+        </div>
+        <div aria-labelledby="casetype-tabMenu" class="tab-pane fade border" id="casetypetab" role="tabpanel">
+         <div id="casetype_div">
+          <form action="" id="frm_casetype" method="post" name="frm_casetype">
+           <h2 class="h2class text-start border-bottom py-2 ps-2" tabindex="0">
+            Case Status : Search by Case Type
+           </h2>
+           <p class="visually-hidden">
+            How to 1. Select the Case Type from the select box. 2. In the Year box, enter the Case Registration Year. 3. Click on either the Pending or Disposed option button, according to the status of the Case. 4. Enter the Captcha (the 5 digit numbers shown on the screen) in the text box provided. 5. Click on the Go button, to get list of all the Cases satisfying the given Case Type condition. 6. Click on the adjacent View button from the list, to see the Case History.
+           </p>
+           <div class="row p-3 align-items-center">
+            <div class="col-md-auto text-sm-start text-md-end">
+             <label class="col-form-label" for="case_type44">
+              <span class="redStar">
+               *
+              </span>
+              Case Type
+             </label>
+            </div>
+            <div class="col-md-3">
+             <select aria-describedby="Select_alert" class="form-select" id="case_type_2" name="case_type_1" required="">
+              <option value="">
+               Select case type
+              </option>
+             </select>
+            </div>
+            <div class="col-md-auto text-sm-start text-md-end">
+             <label class="col-form-label" for="search_year">
+              <span class="redStar" style="float:left">
+               *
+              </span>
+              Year
+             </label>
+            </div>
+            <div class="col-md-auto">
+             <input autocomplete="off" class="form-control regyear" id="search_year" maxlength="4" name="search_year" onkeypress="return /[0-9]/.test(event.key);" placeholder="Year" type="text"/>
+            </div>
+            <div class="col-md-auto">
+             <div class="form-check form-check-inline">
+              <input checked="checked" class="form-check-input" id="radPCT" name="case_status" type="radio" value="Pending"/>
+              <label class="form-check-label" for="radPCT">
+               Pending
+              </label>
+             </div>
+             <div class="form-check form-check-inline">
+              <input class="form-check-input" id="radDCT" name="case_status" type="radio" value="Disposed"/>
+              <label class="form-check-label" for="radDCT">
+               Disposed
+              </label>
+             </div>
+            </div>
+           </div>
+           <div class="row px-3">
+            <label class="capLabel col-md-2 col-form-label font-weight-bold text-lg-end" for="">
+             Captcha
+            </label>
+            <div class="col-md-auto row" id="div_captcha_ct">
+            </div>
+            <label class="col-md-auto col-form-label text-lg-right font-weight-bold" for="ct_captcha_code">
+             Enter Captcha
+            </label>
+            <input autocomplete="off" class="col-md-2 form-control w-auto" id="ct_captcha_code" maxlength="6" name="ct_captcha_code" placeholder="Enter Captcha" type="text"/>
+           </div>
+           <div class="row p-3">
+            <div class="col-2">
+            </div>
+            <div class="col-md-auto">
+             <button class="btn btn-primary" onclick="submitCaseType();" type="button">
+              Go
+             </button>
+             <input class="btn btn-secondary" name="reset" type="reset" value="Reset"/>
+            </div>
+           </div>
+           <div class="p-2" id="res_case_type">
+           </div>
+           <div class="row p-3" id="help_case_type">
+            <div class="col">
+             <h1 class="bg-primary fw-bold text-white howtotext rounded p-1">
+              <i aria-hidden="true" class="fa fa-question-circle">
+              </i>
+              How to
+             </h1>
+             <ul class="list-group list-group-numbered">
+              <li class="list-group-item">
+               <a href="/ecourtindia_v6/?p=view_help_videos/show_help_videos&amp;caseSearchType=CSCaseTypeHelp&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer" target="_blank">
+                Click here to view help video
+               </a>
+              </li>
+              <li class="list-group-item">
+               Select case type
+              </li>
+              <li class="list-group-item">
+               In the Year box, enter the Case Registration Year.
+              </li>
+              <li class="list-group-item">
+               Click on either the Pending or Disposed option button, according to the status of the Case.
+              </li>
+              <li class="list-group-item">
+               Enter the Captcha (the 5 alphanumeric characters shown on the screen) in the text box provided.
+              </li>
+              <li class="list-group-item">
+               Click on the Go button, to get list of all the Cases satisfying the given Case Type condition
+              </li>
+              <li class="list-group-item">
+               Click on the adjacent View button from the list, to see the Case History.
+              </li>
+             </ul>
+            </div>
+           </div>
+          </form>
+         </div>
+         <p class="text-center m-0">
+          <button class="btn btn-primary px-2 my-2 mx-auto" id="main_back_caseType" onclick="main_back('CScaseType')" style="display:none">
+           Back
+          </button>
+         </p>
+         <div id="CScaseType">
+         </div>
+         <div id="caseBusinessDiv_caseType" style="display:none">
+         </div>
+         <div class="col text-center" id="printDiv_casetype" style="display:none;">
+          <input class="button btn btn-primary mx-auto" id="printbtn" onclick="printContent('caseBusinessDiv_caseType');" type="button" value="Print"/>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </main>
+   </div>
+  </div>
+  <div aria-labelledby="alert message" aria-modal="true" class="modal fade" data-bs-backdrop="static" data-bs-keyboard="false" id="bs_alert" role="dialog" tabindex="-1">
+   <div class="modal-dialog" role="document">
+    <div class="modal-content">
+     <div class="modal-body px-2 py-4">
+     </div>
+     <div class="modal-footer">
+      <button class="btn btn-primary btn-sm" data-bs-dismiss="modal" type="button">
+       OK
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <!-- <div class="row mt-2">
+		<div class="col">
+		<h3 class="bg-primary fw-bold text-white howtotext rounded p-1"><i class="fa fa-question-circle" aria-hidden="true"></i>&nbsp;How to</h3>
+			<ul class="list-group list-group-numbered">
+          <li class="list-group-item"><a target="_blank" rel="noopener noreferrer" href="https://services.ecourts.gov.in/ecourtindia_v6/static/viewHelpVideo.php?caseSearchType=CSPartyNameHelp">Click here to view help video</a></li>
+          <li class="list-group-item">Enter the Party Name, in part (minimum 3 characters) or full</li>
+          <li class="list-group-item">Party Name maybe the name of the Petitioner, Plaintiff, Complainant, Respondent, Defendant, Appellant, Accused or Extra Party.</li>
+          <li class="list-group-item">In the Year box, enter the Case Registration Year.</li>
+		  <li class="list-group-item">Select Pending or Disposed option button according to the status of the case. Click on Both option if case status is not known</li>
+		  <li class="list-group-item">Enter the Captcha (the 5 alphanumeric characters shown on the screen) in the text box provided.</li>
+		  <li class="list-group-item">vii.Click on Go button to view the case details for the given FIR Number</li>
+		  <li class="list-group-item">Click on the Go button, to get the list of cases matching the given party name</li>
+</ul>
+		</div>
+	  </div> -->
+  <script src="/ecourtindia_v6/js/searchByCaseStatus.js">
+  </script>
+  <script>
+   $(document).ready(function(){
+	
+	setTimeout(function(){
+	 var state_code =$("#sess_state_code").val() ;
+	 var dist_code=$('#sess_dist_code').val();
+	 var courtArr=$('#court_complex_code').val();
+	//alert(state_code+"--"+dist_code+'=='+courtArr)	
+	 if(state_code==0 || dist_code==0 || courtArr==0) {
+		 errorAlert(alerts_array[485]);
+		return false;
+     	// alert("Select State District and Court Complex ");
+		 //return false;
+	 }
+	},1000);
+});
+  </script>
+  <br/>
+  <br/>
+  <br/>
+  <br/>
+  <div class="alert alert-danger alert-dismissiblefade" style="align:center;text-align:center;display: none;">
+   <a aria-label="close" class="btn-close" data-bs-dismiss="alert" href="#" style="padding: 0px;">
+    ×
+   </a>
+   <div id="msg-danger">
+   </div>
+  </div>
+  <div class="alert alert-success alert-dismissible fade" style="align:center;text-align:center;display: none;">
+   <a aria-label="close" class="btn-close" data-bs-dismiss="alert" href="#" style="padding: 0px;">
+    ×
+   </a>
+   <div id="msg-success">
+   </div>
+  </div>
+  <div class="alert alert-warning alert-dismissible fade" style="align:center;text-align:center;display: none;">
+   <a aria-label="close" class="btn-close" data-bs-dismiss="alert" href="#" style="padding: 0px;">
+    ×
+   </a>
+   <div id="msg-warning">
+   </div>
+  </div>
+  <div class="alert alert-info alert-dismissible fade" style="align:center;text-align:center;display: none;">
+   <a aria-label="close" class="btn-close" data-bs-dismiss="alert" href="#" style="padding: 0px;">
+    ×
+   </a>
+   <div id="msg-info">
+   </div>
+  </div>
+  <input id="base_url" name="base_url" type="hidden" value="/ecourtindia_v6"/>
+  <input id="app_token" name="app_token" type="hidden" value="1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19"/>
+  <input id="sessionlangid" name="sessionlangid" type="hidden" value="1"/>
+  <div aria-label="loading panel" class="modal fade" id="loadMe" role="dialog" tabindex="-1">
+   <div class="modal-dialog modal-sm" role="document">
+    <div class="modal-content">
+     <div class="modal-body text-center">
+      <div class="fa-2x">
+       <i class="fas fa-spinner fa-spin">
+       </i>
+      </div>
+      <div class="loader">
+      </div>
+      <div clas="loader-txt">
+       <p>
+        Loading...
+       </p>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div aria-label="validation error panel" class="modal fade" id="validateError" role="dialog" style="display:none;" tabindex="-1">
+   <div class="modal-dialog" role="document">
+    <div class="modal-content">
+     <div class="modal-header text-center align-items-start">
+      <i class="fas fa-3x fa-exclamation-triangle mb-3 text-secondary mx-auto w-100 d-none" id="errorIcon">
+      </i>
+      <i aria-hidden="true" class="fas fa-3x fa-check-circle mb-3 text-success mx-auto w-100" id="successIcon">
+      </i>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" onclick="closeModel({modal_id:'validateError'})" type="button">
+      </button>
+     </div>
+     <div class="modal-body p-1 text-center">
+      <div clas="loader-txt">
+       <div class="alert alert-danger-cust" style="align:center;text-align:center;word-wrap: break-word;">
+       </div>
+       <div class="alert alert-success-cust" style="align:center;text-align:center;display: none;word-wrap: break-word;">
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <!-- Modal -->
+  <div aria-hidden="true" aria-labelledby="externalSite" class="modal fade" id="externalSiteModal" tabindex="-1">
+   <div class="modal-dialog">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title" id="externalSite">
+       External site alert
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body">
+      <p>
+       This link shall take you to a external webpage. For any query regarding the contents of the linked page, please contact the webmaster of the concerned website.
+      </p>
+     </div>
+     <div class="modal-footer">
+      <a class="btn btn-success" id="externalSiteLink" target="_blank">
+       Go
+      </a>
+      <button class="btn btn-danger" data-bs-dismiss="modal" type="button">
+       Cancel
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <!-- Modal -->
+  <div aria-hidden="true" aria-label="Orders panel" class="modal fade" id="modalOders" tabindex="-1">
+   <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title">
+       PDF Viewer
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body" id="modal_order_body">
+     </div>
+    </div>
+   </div>
+  </div>
+  <div aria-hidden="true" aria-label="Acknowlegement panel" class="modal fade" id="modal-ack" tabindex="-1">
+   <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h5 class="modal-title">
+       Acknowlegement
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body" id="modal_ack_body">
+     </div>
+    </div>
+   </div>
+  </div>
+  <div aria-hidden="true" aria-labelledby="externalSite" class="modal fade" id="modal_trans_est" tabindex="-1">
+   <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+     <div class="modal-header" style="background-color:#9edbf9;">
+      <h5 class="modal-title">
+       History
+      </h5>
+      <button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+      </button>
+     </div>
+     <div class="modal-body" id="modal_est_trans_body">
+     </div>
+    </div>
+   </div>
+  </div>
+  <script>
+   $('button').attr('type','button');
+  </script>
+  <!-- Footer -->
+  <div class="container-fluid clearfix" id="footer-container" role="contentinfo">
+   <div class="row topfooter">
+    <div class="col-md-3 borderright">
+     <nav>
+      <div class="row">
+       <ol class="col footerlinks">
+        <li>
+         <a href="/ecourtindia_v6/?p=about_us/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">
+          About Us
+         </a>
+        </li>
+        <li>
+         <a href="/ecourtindia_v6/?p=news_letter/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">
+          Newsletter
+         </a>
+        </li>
+        <li>
+         <a href="/ecourtindia_v6/?p=forms_for_advocates/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">
+          Forms for Advocates
+         </a>
+        </li>
+        <li>
+         <a href="/ecourtindia_v6/?p=help_videos/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">
+          Help Videos
+         </a>
+        </li>
+        <li>
+         <a href="/ecourtindia_v6/?p=site_map/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">
+          Site map
+         </a>
+        </li>
+        <li>
+         <a href="/ecourtindia_v6/?p=contact_us/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">
+          Contact Us
+         </a>
+        </li>
+        <li>
+         <a href="/ecourtindia_v6/?p=web_info_manager/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">
+          Web Information Manager
+         </a>
+        </li>
+        <li>
+         <a href="/ecourtindia_v6/?p=terms_and_conditions/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">
+          Terms and Conditions
+         </a>
+        </li>
+        <li>
+         <a href="/ecourtindia_v6/?p=copy_right_policy/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">
+          Copyright Policy
+         </a>
+        </li>
+        <li>
+         <a href="/ecourtindia_v6/?p=hyper_linking_policy/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">
+          Hyperlinking Policy
+         </a>
+        </li>
+        <li>
+         <a href="/ecourtindia_v6/?p=privacy_policy/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">
+          Privacy Policy
+         </a>
+        </li>
+        <li>
+         <a href="/ecourtindia_v6/?p=accessibility_statement/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">
+          Accessibility Statement
+         </a>
+        </li>
+        <li>
+         <a href="/ecourtindia_v6/?p=screen_reader_access/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">
+          Screen Reader Access
+         </a>
+        </li>
+        <li>
+         <a href="/ecourtindia_v6/?p=disclaimer/index&amp;app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">
+          Disclaimer
+         </a>
+        </li>
+        <!--<li><a href="/ecourtindia_v6/?p=help/index&app_token=1c77394707e405aa0399c5fb5469914d40d41735f392c01c1fb3431c63660f19" rel="noopener noreferrer">Help</a></li>-->
+       </ol>
+      </div>
+     </nav>
+    </div>
+    <!--end od border right class-->
+    <div class="col-md-6">
+     <div class="align-middle" id="complementary" role="complementary">
+      <a href="#" onclick="externalLink('http://www.digitalindia.gov.in/')" rel="noopener noreferrer" title="Digital India External website that opens a new window">
+       <img alt="Digital India External website that opens a new window" class="digital-india fooimg" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAF8AAAAzAQMAAADLtEaXAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAAA9JREFUeNpjYBgFo2DQAQAClwABoAxxLwAAAABJRU5ErkJggg=="/>
+      </a>
+      <a href="#" onclick="externalLink('http://www.india.gov.in/')" rel="noopener noreferrer" title="National Portal of India External website that opens a new window">
+       <img alt="National Portal of India External website that opens a new window" class="india-gov-logo fooimg" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAtAQMAAAADY37xAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAAA5JREFUeNpjYBgFIwgAAAHvAAGdRJ3dAAAAAElFTkSuQmCC"/>
+      </a>
+      <a href="#" onclick="externalLink('https://doj.gov.in/')" rel="noopener noreferrer" title="Department of Justice External website that opens a new window">
+       <img alt="Department of Justice External website that opens a new window" class="doj-logo fooimg" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAAAtAQMAAABf6T3VAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAAA9JREFUeNpjYBgFo2D4AAAC0AAB4tdONAAAAABJRU5ErkJggg=="/>
+      </a>
+      <a href="#" onclick="externalLink('https://ecommitteesci.gov.in/')" title="e-Committee Supreme Court of India External website that opens a new window">
+       <img alt="e-Committee Supreme Court of India" class="fooimg" src="images/ecommittee-logo.png"/>
+      </a>
+      <a href="#" onclick="externalLink('http://indiacode.nic.in/')" rel="noopener noreferrer" title="India Code External website that opens a new window">
+       <img alt="India Code Centre External website that opens a new window" class="fooimg" src="images/IC-logo.png"/>
+      </a>
+      <a href="#" onclick="externalLink('https://www.nic.in/')" title="National Informatics Centre External website that opens a new window">
+       <img alt="National Informatics Centre External website that opens a new window" class="fooimg" src="images/nic-logo.png"/>
+      </a>
+     </div>
+     <!--end of row-->
+     <div class="row">
+      <p>
+       This site is designed, hosted and maintained by
+       <a class="nicLink" href="#" onclick="externalLink('http://www.nic.in/')" rel="noopener noreferrer" title="National Informatics Centre">
+        National Informatics Centre (NIC)
+        <span class="visually-hidden">
+         External website that opens a new window
+        </span>
+       </a>
+       Ministry of Electronics &amp; Information Technology,
+	Government of India.
+      </p>
+     </div>
+     <!--end of row-->
+    </div>
+    <!--end of complementary-->
+    <div class="col-md-3">
+     <!--	<p>Last reviewed and updated on&nbsp;:&nbsp; 21 October 2022</p>      -->
+     <p>
+      Last Reviewed and Updated on: 2 April 2024
+     </p>
+     <p>
+      <strong>
+       Download eCourts Services App :
+      </strong>
+     </p>
+     <p>
+      <a href="#" onclick="externalLink('https://play.google.com/store/apps/details?id=in.gov.ecourts.eCourtsServices')" rel="noopener noreferrer" tabindex="0" title="Google play External website that opens a new window">
+       <img alt="Google Play" class="gp-b" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHkAAAAkAQMAAACXJAcjAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAAA9JREFUeNpjYBgFo4C2AAACZAABt2QzvQAAAABJRU5ErkJggg=="/>
+      </a>
+      <a href="#" onclick="externalLink('https://apps.apple.com/in/app/ecourts-services/id1260905816')" rel="noopener noreferrer" tabindex="0" title="App Store External website that opens a new window">
+       <img alt="App Store" class="app-store-b" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGgAAAAkAQMAAABfSO31AAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAAA5JREFUeNpjYBgFIxEAAAH4AAF2a/E1AAAAAElFTkSuQmCC"/>
+      </a>
+     </p>
+    </div>
+   </div>
+   <!--end of top footer row-->
+   <div class="row bottomfooter bg-dark">
+    <div class="col p-1">
+     <p class="m-0">
+      S3 ┬® 2022 eCommittee Supreme Court of India. All Rights Reserved
+     </p>
+    </div>
+   </div>
+  </div>
+  <!-- End of Main Content -->
+  <!-- End of Content Wrapper -->
+  <!-- End of Page Wrapper -->
+  <!-- Scroll to Top Button-->
+  <a aria-label="scroll to top" class="scroll-to-top rounded d-none" href="#page-top">
+   <i class="fas fa-angle-up">
+   </i>
+  </a>
+  <a id="topbutton">
+   <span class="visually-hidden">
+    go to Top
+   </span>
+   <i class="fa fa-arrow-up">
+   </i>
+  </a>
+ </body>
+</html>

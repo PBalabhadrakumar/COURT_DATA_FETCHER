@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Court Data Fetcher</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Court Data Fetcher</h1>
+
+    <form method="POST">
+        <label>Case Type:</label>
+        <input type="text" name="case_type" required><br>
+
+        <label>Case Number:</label>
+        <input type="number" name="case_number" required><br>
+
+        <label>Case Year:</label>
+        <input type="number" name="case_year" required><br>
+
+        <label>Court Complex Code:</label>
+        <input type="text" name="court_complex" required><br>
+
+        <button type="submit">Fetch Details</button>
+    </form>
+
+    {% if result %}
+        {% if result.error %}
+            <p style="color:red;">Error: {{ result.error }}</p>
+        {% else %}
+            <h2>Case Details</h2>
+            <p><strong>Case Title:</strong> {{ result.case_title }}</p>
+            <p><strong>Filing Date:</strong> {{ result.filing_date }}</p>
+            <p><strong>Status:</strong> {{ result.status }}</p>
+            <p><strong>Next Hearing:</strong> {{ result.next_hearing }}</p>
+        {% endif %}
+    {% endif %}
+</body>
+</html>
